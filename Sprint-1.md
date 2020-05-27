@@ -23,9 +23,13 @@ We undervalued user stories because of our inexperience on sprint planning.
 
 # Screenshots
 The following is a screenshot of the state of the application at the end of the sprint:
+<details>
+  <summary>Click to expand!</summary>
+  
+  ![1](https://user-images.githubusercontent.com/23641910/79050140-54b67080-7c28-11ea-99b8-27413a9f34f9.png)
+  ![2](https://user-images.githubusercontent.com/23641910/79050141-56803400-7c28-11ea-9c23-236e2a43b0e9.png)
 
-![1](https://user-images.githubusercontent.com/23641910/79050140-54b67080-7c28-11ea-99b8-27413a9f34f9.png)
-![2](https://user-images.githubusercontent.com/23641910/79050141-56803400-7c28-11ea-9c23-236e2a43b0e9.png)
+</details>
 
 
 ***
