@@ -12,3 +12,4 @@ ParkingSpot:
 # Sprint report
 
 We undervalued user stories because of our inexperience on sprint planning.
+![Sprint0-page-001](https://user-images.githubusercontent.com/17183447/83008937-45438900-a016-11ea-8834-7be840d7d73c.jpg)
