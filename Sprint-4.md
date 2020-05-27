@@ -7,7 +7,7 @@
 These are the screenshots at the current state of the application at the end of the sprint:
 
 <details>
-  <summary>Click to expand!</summary>
+  <summary>TODO!</summary>
   
   ## TODO
 </details>
