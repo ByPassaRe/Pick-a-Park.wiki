@@ -1,6 +1,6 @@
   * [Home](https://github.com/ByPassaRe/Pick-a-Park/wiki)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
-  * [Sprints]()
+  * [Sprints](#)
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
     * [Sprint 2](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-2)
     * [Sprint 3](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-3)
