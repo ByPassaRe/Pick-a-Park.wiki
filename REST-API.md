@@ -6,6 +6,15 @@ We used this framework to document our REST APIs with the following node package
 
 This documentation is available on **port 5000** at **/docs** resource (eg. localhost:5000/docs).
 
+# Table of Contents
+- [Schemas](#schemas)
+- [User](#user)
+- [Bug Report](#bug-report)
+- [Issue](#issue)
+- [Parking Spot](#parking-spot)
+- [Prenotation](#prenotation)
+- [Transaction](#transaction)
+- [Auth](#auth)
 
 # Schemas
 ![SCHEMAS](https://user-images.githubusercontent.com/17183447/83746134-f1aced00-a65e-11ea-8602-1e0aa46c9c67.png)
