@@ -1,5 +1,6 @@
  ### Sidebar
   * [Home](https://github.com/ByPassaRe/Pick-a-Park/wiki)
+  * [Project Assignment](https://github.com/ByPassaRe/Pick-a-Park/wiki/Project-Assignment)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
   * **Sprints**
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
