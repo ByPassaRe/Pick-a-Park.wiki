@@ -3,6 +3,7 @@
   * [Project Assignment](https://github.com/ByPassaRe/Pick-a-Park/wiki/Project-Assignment)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
   * [Overview and Motivation](https://github.com/ByPassaRe/Pick-a-Park/wiki/Overview-and-Motivation)
+  * [Technologies](https://github.com/ByPassaRe/Pick-a-Park/wiki/Technologies)
   * **Sprints**
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
     * [Sprint 2](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-2)
