@@ -2,7 +2,6 @@
   * [Home](https://github.com/ByPassaRe/Pick-a-Park/wiki)
   * [Project Assignment](https://github.com/ByPassaRe/Pick-a-Park/wiki/Project-Assignment)
   * [Overview](https://github.com/ByPassaRe/Pick-a-Park/wiki/Overview)
-  * [Sensors](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sensors)
   * [Technologies and Languages](https://github.com/ByPassaRe/Pick-a-Park/wiki/Technologies-and-Languages)
   * Sprints
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
@@ -14,3 +13,4 @@
     * [Component diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Component-diagram)
     * [Sequence diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sequence-diagram)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
+  * [Sensors](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sensors)
