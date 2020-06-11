@@ -34,8 +34,10 @@
 <img src="https://user-images.githubusercontent.com/17183447/84311992-884c4300-ab64-11ea-9384-2d15c2e3cd97.png" height="100" />
 <img src="https://user-images.githubusercontent.com/17183447/84312029-98642280-ab64-11ea-99bd-4cf4b66ce87d.png" height="100" />
 <img src="https://user-images.githubusercontent.com/17183447/84312071-a87c0200-ab64-11ea-9d5f-df8f7eec85ae.png" height="100" />
+![image](https://user-images.githubusercontent.com/17183447/84358398-62a45580-abc7-11ea-8bbe-b945b6317a19.png)
 
 * UML
+* Visual Paradigm
 * Swagger (api)
 * jest (backend)
 * supertest (backend)
