@@ -1,6 +1,7 @@
  ### Sidebar
   * [Home](https://github.com/ByPassaRe/Pick-a-Park/wiki)
   * [Project Assignment](https://github.com/ByPassaRe/Pick-a-Park/wiki/Project-Assignment)
+  * [Overview](https://github.com/ByPassaRe/Pick-a-Park/wiki/Overview)
   * [Sensors](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sensors)
   * [Technologies and Languages](https://github.com/ByPassaRe/Pick-a-Park/wiki/Technologies-and-Languages)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
