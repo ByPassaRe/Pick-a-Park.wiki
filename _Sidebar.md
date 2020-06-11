@@ -9,6 +9,7 @@
     * [Sprint 2](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-2)
     * [Sprint 3](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-3)
     * [Sprint 4](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-4)
+    * [Burndown Chart](https://github.com/ByPassaRe/Pick-a-Park/wiki/Burndown-Chart)
   * Diagrams
     * [Class diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Class-diagram)
     * [Component diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Component-diagram)
