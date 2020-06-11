@@ -5,7 +5,7 @@
   * [Sensors](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sensors)
   * [Technologies and Languages](https://github.com/ByPassaRe/Pick-a-Park/wiki/Technologies-and-Languages)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
-  * **Sprints**
+  * Sprints
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
     * [Sprint 2](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-2)
     * [Sprint 3](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-3)
