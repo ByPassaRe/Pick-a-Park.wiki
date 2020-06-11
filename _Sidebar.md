@@ -4,6 +4,7 @@
   * [Overview](https://github.com/ByPassaRe/Pick-a-Park/wiki/Overview)
   * [Technologies and Languages](https://github.com/ByPassaRe/Pick-a-Park/wiki/Technologies-and-Languages)
   * Sprints
+    * [Introduction](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprints---Introduction)
     * [Sprint 1](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-1)
     * [Sprint 2](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-2)
     * [Sprint 3](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-3)
