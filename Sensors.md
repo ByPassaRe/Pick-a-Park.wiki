@@ -33,9 +33,3 @@ Pick A Park, in addition to the efficiency in the consumption of the batteries o
 
 Looking in more detail to the local solution, Bosch Parking Lot Sensor parking sensor is able to identify and report the spaces available within a parking lot, allowing the user to know, through the use of the Pick A Park application, the time required to reach it and, subsequently, to make the payment directly with the smartphone only for the time needed to park. The sensors can be easily installed without further and expensive construction works of structures other than those already in place, consequently ensuring a reduced initial investment expense.
 
-## Conclusions
-Pick A Park improves the quality of life in terms of time, cost and health.The time spent searching for the parking space is reduced by 35% and, consequently, the emissions of harmful gases harmful to humans and in particular CO2 also decrease.
-In addition, municipality insiders can exercise precise control because, with this system, motorists are encouraged to pay for parking regularly and intelligently. 
-Indeed, the sensor automatically recognizes the occupation of each individual parking space and communicates the data to the control center of the municipal administration. In this way it is possible to check remotely that all the parking lots are lawfully occupied, with the relative timely payment of the parking fee, in line with the actual duration of the occupation time. The possibility for local authorities to actively monitor the traffic on the stands through IT systems, will make it possible to drastically reduce management and control costs.
-
-
