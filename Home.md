@@ -1,2 +1,9 @@
-![Sprints](https://user-images.githubusercontent.com/17183447/83008852-1fb67f80-a016-11ea-991e-f9e8f2dd8d92.gif)
+<p align="center">
+ <img src="https://github.com/ByPassaRe/Pick-a-Park/blob/master/assets/images/logo.png" width="300"/>
+</p>
+
+<p align="center">
+ This is Pick-A-Park!
+</p>
+
 
