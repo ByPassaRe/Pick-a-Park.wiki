@@ -10,7 +10,7 @@
     * [Sprint 3](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-3)
     * [Sprint 4](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sprint-4)
   * Diagrams
-    * Class diagram
-    * Component diagram
-    * Sequence diagram
+    * [Class diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Class-diagram)
+    * [Component diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Component-diagram)
+    * [Sequence diagram](https://github.com/ByPassaRe/Pick-a-Park/wiki/Sequence-diagram)
   * [Rest API](https://github.com/ByPassaRe/Pick-a-Park/wiki/REST-API)
